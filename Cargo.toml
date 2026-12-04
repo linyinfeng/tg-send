@@ -15,6 +15,6 @@ teloxide = "*"
 tokio = { version = "*", features = [ "macros", "rt-multi-thread" ] }
 log = "*"
 pretty_env_logger = "*"
-thiserror = "*"
+anyhow = "*"
 clap = { version = "*", features = [ "cargo", "derive" ] }
 serde_json = "*"
